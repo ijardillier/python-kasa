@@ -334,6 +334,7 @@ All Tapo devices require authentication.<br>Hub-Connected Devices may work acros
 - **C325WB**
   - Hardware: 1.0 (EU) / Firmware: 1.1.17
   - Hardware: 1.0 (EU) / Firmware: 1.4.4
+  - Hardware: 1.0 (US) / Firmware: 1.2.2
 - **C460**
   - Hardware: 1.0 (CA) / Firmware: 1.2.0
 - **C520WS**
